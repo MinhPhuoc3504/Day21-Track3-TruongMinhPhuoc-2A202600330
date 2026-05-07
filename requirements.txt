@@ -1,0 +1,27 @@
+# Lab 21 — LoRA Fine-tuning Requirements
+# Run on Google Colab with T4 GPU
+# Python 3.12
+
+# Core training stack
+unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git
+trl>=0.12,<0.16
+peft
+accelerate
+bitsandbytes
+
+# Data & evaluation
+datasets
+numpy
+pandas
+matplotlib
+seaborn
+
+# Base transformers (auto-installed by unsloth, pinned for reproducibility)
+transformers>=5.0.0
+torch>=2.0.0
+
+# Note: exact versions from Colab session
+# unsloth==2026.5.2
+# trl==0.15.2
+# transformers==5.5.0
+# torch==2.10.0+cu128
